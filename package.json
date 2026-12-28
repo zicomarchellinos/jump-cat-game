@@ -1,0 +1,1 @@
+{"description":"Jump Cat - kucing lompat platform vertikal di browser","name":"jump-cat-game","private":true,"scripts":{"dev":"node server.mjs","start":"node server.mjs","test":"node --check src/main.js && node --check src/game.js && node --check src/cat.js && node --check src/audio.js && node --check src/levels.js"},"type":"module","version":"1.0.0"}
