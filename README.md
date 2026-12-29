@@ -1,6 +1,6 @@
 # Jump Cat
 
-Game browser kucing lompat platform vertikal. Bantu Mochi naik ke warung ikan di tiga level: Atap Pasar Pagi, Gang Lampion, dan Menara Bulan.
+Game browser kucing lompat platform vertikal. Bantu Mochi naik ke warung ikan di empat level: Atap Pasar Pagi, Gang Lampion, Menara Bulan, dan Menara Kembang Api.
 
 Main live: https://zmsg.my.id/jump-cat/
 
@@ -32,3 +32,14 @@ Dibangun dengan bantuan gamedev agent skills: router, game-loop, platformer, gam
 ## Tema Tahun Baru 2027 (v1.1.0)
 
 Default aktif: langit malam, kembang api, confetti, banner 2027, lampu warna di platform, dan topi pesta untuk Mochi. Tombol 🎆 di kanan atas berganti ke tema klasik; pilihan tersimpan di browser.
+
+## Fitur v1.2.0 (gas semua 1-8)
+
+1. Skin kucing Tahun Baru: Pesta, Emas, Biru Es, Malam (tersimpan).
+2. Power-up 🚀 roket (terbang naik) & 🧲 magnet koin 8 detik.
+3. Musuh anjing penjaga patroli di platform; injak dari atas untuk pingsan +100, kena samping mengurangi nyawa.
+4. Level 4 Menara Kembang Api.
+5. Mode Endless tanpa garis finis.
+6. Leaderboard skor top 10 di perangkat ini (localStorage, bukan global).
+7. Misi harian 3 misi berganti tiap hari, hadiah ikan masuk tabungan ikan.
+8. Balapan 2 pemain satu perangkat: P1 A/D+W (X = JUMP 2x), P2 panah (↓ = JUMP 2x), tombol sentuh P1/P2 di HP. Bukan online.
